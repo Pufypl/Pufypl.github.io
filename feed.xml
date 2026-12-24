@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <oferta>
-  <data_utworzenia>2026-12-21 21:20:30</data_utworzenia>
+  <data_utworzenia>2026-12-23 21:21:14</data_utworzenia>
   <produkty>
     <produkt>
       <id>55932612542846</id>
@@ -8450,233 +8450,6 @@
       <dostepnosc>7</dostepnosc>
     </produkt>
     <produkt>
-      <id>55932774973822</id>
-      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV06]]></nazwa>
-      <cena_brutto>579.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932774973822</atrybut>
-        <atrybut nazwa="EAN">5900779632097</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[300 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[1]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
-      <id>55932775006590</id>
-      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV23]]></nazwa>
-      <cena_brutto>579.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27540.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932775006590</atrybut>
-        <atrybut nazwa="EAN">5900779632103</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[300 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[1]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
-      <id>55932775039358</id>
-      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV28]]></nazwa>
-      <cena_brutto>579.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27531.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932775039358</atrybut>
-        <atrybut nazwa="EAN">5900779632110</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[300 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[1]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
-      <id>55932775072126</id>
-      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV47]]></nazwa>
-      <cena_brutto>579.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27520.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932775072126</atrybut>
-        <atrybut nazwa="EAN">5900779632127</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[300 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[1]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
       <id>55932183740798</id>
       <nazwa><![CDATA[Pufa Sakwa L Amore Plusz - A6]]></nazwa>
       <cena_brutto>344.80</cena_brutto>
@@ -9278,6 +9051,233 @@
         </cecha>
         <cecha nazwa="Wypełnienie:">
           <definicja><![CDATA[400 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[1]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932774973822</id>
+      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV06]]></nazwa>
+      <cena_brutto>579.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932774973822</atrybut>
+        <atrybut nazwa="EAN">5900779632097</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[300 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[1]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932775006590</id>
+      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV23]]></nazwa>
+      <cena_brutto>579.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27540.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932775006590</atrybut>
+        <atrybut nazwa="EAN">5900779632103</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[300 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[1]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932775039358</id>
+      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV28]]></nazwa>
+      <cena_brutto>579.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27531.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932775039358</atrybut>
+        <atrybut nazwa="EAN">5900779632110</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[300 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[1]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932775072126</id>
+      <nazwa><![CDATA[Fotel Mini Keiko Bukla + podnóżek - SV47]]></nazwa>
+      <cena_brutto>579.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel Mini Keiko z podnóżkiem może być doskonałym dodatkiem do salonu, pokoju wypoczynkowego lub sypialni. Zapewnia wygodne miejsce do relaksu i odpoczynku, a jednocześnie wnosi element stylu i elegancji do wnętrza. Dzięki wypełnieniu granulatem jest lekki i łatwy do przemieszczania w zależności od potrzeb.Tkanina bukla posiada pętelkową fakturę składającą się właśnie z pętelek i supełków, które dają nieregularną i falistą powierzchnię. Ta tkanina jest zatem niezwykle miękka, puszysta i przyjemna w dotyku niczym futerko baranka. Puchatość tkaniny bukla sprawia, że jest ona bardzo ciepła i przytulna. Z pozoru delikatna i krucha tkanina bukla jest tak naprawdę mocna i wytrzymała. Dobrze radzi sobie z codziennym użytkowaniem, a pętelki są trwałe i nie zaciągają się. Podnóżek wysokość: 30cm długość: 55cm szerokość: 40 cm wypełnienie: granulat 80l]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27520.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27548.jpg?v=1752166124]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29238.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27547.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27549.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27550.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27551.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27552.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27555.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27554.jpg?v=1763543364]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27553.jpg?v=1763543364]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-mini-keiko-bukla-podnozek]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932775072126</atrybut>
+        <atrybut nazwa="EAN">5900779632127</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[300 LITERS]]></definicja>
         </cecha>
         <cecha nazwa="Posiada atest:">
           <definicja><![CDATA[PZH]]></definicja>
@@ -29654,6 +29654,453 @@
       <dostepnosc>7</dostepnosc>
     </produkt>
     <produkt>
+      <id>55932218048894</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E1 biały]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE1_2.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218048894</atrybut>
+        <atrybut nazwa="EAN">5900779603493</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218245502</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E6 czerwony]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE6_3.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218245502</atrybut>
+        <atrybut nazwa="EAN">5900779603547</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218376574</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E10 niebieski]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218376574</atrybut>
+        <atrybut nazwa="EAN">5900779603585</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218540414</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E14 czarny]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE14_2.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218540414</atrybut>
+        <atrybut nazwa="EAN">5900779603622</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218573182</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E15 popielaty]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE15_3.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218573182</atrybut>
+        <atrybut nazwa="EAN">5900779603639</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218605950</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E16 limonkowy]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE16_3.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218605950</atrybut>
+        <atrybut nazwa="EAN">5900779603646</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218638718</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E17 cappucino]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/01-1_d91f513d-c8b4-4691-8bdd-d2da874c49b3.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218638718</atrybut>
+        <atrybut nazwa="EAN">5900779603653</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932218671486</id>
+      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E9 zielony]]></nazwa>
+      <cena_brutto>453.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE9_3.jpg?v=1787226853]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932218671486</atrybut>
+        <atrybut nazwa="EAN">5900779603578</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
       <id>55932775760254</id>
       <nazwa><![CDATA[Podnóżek Nila Bukla - SV06]]></nazwa>
       <cena_brutto>340.00</cena_brutto>
@@ -31022,453 +31469,6 @@
       <atrybuty>
         <atrybut nazwa="Kod">55932375204222</atrybut>
         <atrybut nazwa="EAN">5900779635128</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218048894</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E1 biały]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE1_2.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218048894</atrybut>
-        <atrybut nazwa="EAN">5900779603493</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218245502</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E6 czerwony]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE6_3.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218245502</atrybut>
-        <atrybut nazwa="EAN">5900779603547</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218376574</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E10 niebieski]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218376574</atrybut>
-        <atrybut nazwa="EAN">5900779603585</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218540414</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E14 czarny]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE14_2.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218540414</atrybut>
-        <atrybut nazwa="EAN">5900779603622</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218573182</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E15 popielaty]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE15_3.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218573182</atrybut>
-        <atrybut nazwa="EAN">5900779603639</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218605950</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E16 limonkowy]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE16_3.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218605950</atrybut>
-        <atrybut nazwa="EAN">5900779603646</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218638718</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E17 cappucino]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/01-1_d91f513d-c8b4-4691-8bdd-d2da874c49b3.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218638718</atrybut>
-        <atrybut nazwa="EAN">5900779603653</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-    </produkt>
-    <produkt>
-      <id>55932218671486</id>
-      <nazwa><![CDATA[Fotel Maxi Ekoskóra - E9 zielony]]></nazwa>
-      <cena_brutto>453.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Fotel pufa Maxi Ekoskóra Fotel pufa Maxi Ekoskóra to wersja z wyglądu przypominająca olbrzymi dmuchany balonu. Cechuje ją niezwykła miękkość, która gwarantuje przyjemny i komfortowy wypoczynek. Co więcej, wykonano ją z mocnej ekoskóry, która jest odporna na otarcia, dzięki czemu produkt nawet po wielu latach będzie prezentować tak jak tuż po nabyciu. Także wewnątrz zastosowano odpowiedni materiał, który dobrze się układa, co zapewnia wygodę siedzenia. To model bardzo ceniony przez konsumentów, nie tylko z uwagi na gwarancję komfortowego odpoczynku, ale także ze względu na modny, minimalistyczne styl. Jedyną dekorację stanowi tutaj kolor, który można dowolnie wybrać tak, aby idealnie pasował do wnętrza. Fotel – pufa Maxi Ekoskóra dostępny jest w niezwykle bogatej gamie kolorystycznej, w której nie zabrakło zarówno żywych, jak i stonowanych barw. Gratisowy podnóżek dostępny jest tylko przy zakupie fotela z ekoskóry.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/MAXIE9_3.jpg?v=1787226853]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-1_0ec7f535-1daf-4b1d-93da-bfb1ca7629b0.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-06_85904fbd-8893-4e30-ad42-2ef037326472.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-ekoskora-kolor-PL.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/Maxi-wymiary_7a9885c5-4697-46b4-947c-c606ef1e6f7a.jpg?v=1787226851]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--08_9e5e22d7-abc1-4d9a-87ba-65980d12e028.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/10543.jpg?v=1775811158]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--10_4493495e-c7bf-49c5-b32d-10b246b63e00.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a-10_79ee7108-a59a-477b-aa81-bc7770a9c482.jpg?v=1787226852]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/02-2_ff0317b9-506c-4dd2-8e7b-dac0897b02f2.jpg?v=1787137401]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/a--01_a1306730-ea95-471d-9b2e-c003cf1b25b5.jpg?v=1787137401]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-maxi-1]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932218671486</atrybut>
-        <atrybut nazwa="EAN">5900779603578</atrybut>
       </atrybuty>
       <cechy>
         <cecha nazwa="Materiał:">
