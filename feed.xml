@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <oferta>
-  <data_utworzenia>2026-12-23 21:21:14</data_utworzenia>
+  <data_utworzenia>2026-12-25 21:23:06</data_utworzenia>
   <produkty>
     <produkt>
       <id>55932612542846</id>
@@ -12735,231 +12735,6 @@
 <koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
     </produkt>
     <produkt>
-      <id>55932777267582</id>
-      <nazwa><![CDATA[Fotel Yogi Bukla - SV06]]></nazwa>
-      <cena_brutto>429.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27640.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932777267582</atrybut>
-        <atrybut nazwa="EAN">5900779632134</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[230 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy ]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
-      <id>55932777300350</id>
-      <nazwa><![CDATA[Fotel Yogi Bukla - SV23]]></nazwa>
-      <cena_brutto>429.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932777300350</atrybut>
-        <atrybut nazwa="EAN">5900779632141</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[230 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy ]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
-      <id>55932777333118</id>
-      <nazwa><![CDATA[Fotel Yogi Bukla - SV28]]></nazwa>
-      <cena_brutto>429.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932777333118</atrybut>
-        <atrybut nazwa="EAN">5900779632158</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[230 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy ]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
-      <id>55932777365886</id>
-      <nazwa><![CDATA[Fotel Yogi Bukla - SV47]]></nazwa>
-      <cena_brutto>429.00</cena_brutto>
-      <sciezka><![CDATA[Fotel]]></sciezka>
-      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
-      <zdjecia>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
-        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
-      </zdjecia>
-      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
-      <producent><![CDATA[Furini]]></producent>
-      <atrybuty>
-        <atrybut nazwa="Kod">55932777365886</atrybut>
-        <atrybut nazwa="EAN">5900779632165</atrybut>
-      </atrybuty>
-      <cechy>
-        <cecha nazwa="Materiał:">
-          <definicja><![CDATA[100% pes]]></definicja>
-        </cecha>
-        <cecha nazwa="Wysokość:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-        <cecha nazwa="Wypełnienie:">
-          <definicja><![CDATA[230 LITERS]]></definicja>
-        </cecha>
-        <cecha nazwa="Posiada atest:">
-          <definicja><![CDATA[PZH]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja wypełnienie:">
-          <definicja><![CDATA[6 miesięcy ]]></definicja>
-        </cecha>
-        <cecha nazwa="Gwarancja pokrowiec:">
-          <definicja><![CDATA[24 miesiące]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (przedpłata):">
-          <definicja><![CDATA[35.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
-          <definicja><![CDATA[40.0]]></definicja>
-        </cecha>
-        <cecha nazwa="Maksymalna ilość w przesyłce:">
-          <definicja><![CDATA[]]></definicja>
-        </cecha>
-      </cechy>
-      <dostepnosc>7</dostepnosc>
-<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
-    </produkt>
-    <produkt>
       <id>55931965997438</id>
       <nazwa><![CDATA[Pufa Sakwa L Poliester - NC1 / Poliester]]></nazwa>
       <cena_brutto>364.00</cena_brutto>
@@ -14129,6 +13904,231 @@
         </cecha>
       </cechy>
       <dostepnosc>7</dostepnosc>
+    </produkt>
+    <produkt>
+      <id>55932777267582</id>
+      <nazwa><![CDATA[Fotel Yogi Bukla - SV06]]></nazwa>
+      <cena_brutto>429.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27640.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932777267582</atrybut>
+        <atrybut nazwa="EAN">5900779632134</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[230 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy ]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932777300350</id>
+      <nazwa><![CDATA[Fotel Yogi Bukla - SV23]]></nazwa>
+      <cena_brutto>429.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932777300350</atrybut>
+        <atrybut nazwa="EAN">5900779632141</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[230 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy ]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932777333118</id>
+      <nazwa><![CDATA[Fotel Yogi Bukla - SV28]]></nazwa>
+      <cena_brutto>429.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932777333118</atrybut>
+        <atrybut nazwa="EAN">5900779632158</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[230 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy ]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
+    </produkt>
+    <produkt>
+      <id>55932777365886</id>
+      <nazwa><![CDATA[Fotel Yogi Bukla - SV47]]></nazwa>
+      <cena_brutto>429.00</cena_brutto>
+      <sciezka><![CDATA[Fotel]]></sciezka>
+      <opis><![CDATA[Nowoczesny fotel Yogi wypełniony granulatem doskonale dopasowuje się do kształtu ciała, idealnie je podpierając, dzięki czemu gwarantuje wysoki komfort użytkowania. Starannie wykonana pufa polskiego producenta dostępna jest w kilku odcieniach wysokiej jakości materiału . Ponadto jest bardzo łatwa w czyszczeniu, gdyż ma zdejmowany pokrowiec. Dodatkowo fotel posiada uszy, które służą za uchwyt, dzięki czemu pufę można przenieść w inne miejsce bez zbędnego wysiłku. Wszystkie te cechy razem tworzą fotel dla dzieci, który jest nie tylko wygodny, ale także atrakcyjny wizualnie, co może przyciągnąć uwagę najmłodszych użytkowników.]]></opis>
+      <zdjecia>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27625.jpg?v=1752166152]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/29254.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27626.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27624.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27628.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27630.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27631.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27634.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27635.jpg?v=1763543145]]></zdjecie>
+        <zdjecie><![CDATA[https://cdn.shopify.com/s/files/1/0941/5793/0878/files/27623.jpg?v=1763543145]]></zdjecie>
+      </zdjecia>
+      <link><![CDATA[https://pufy.pl/products/fotel-yogi-bukla]]></link>
+      <producent><![CDATA[Furini]]></producent>
+      <atrybuty>
+        <atrybut nazwa="Kod">55932777365886</atrybut>
+        <atrybut nazwa="EAN">5900779632165</atrybut>
+      </atrybuty>
+      <cechy>
+        <cecha nazwa="Materiał:">
+          <definicja><![CDATA[100% pes]]></definicja>
+        </cecha>
+        <cecha nazwa="Wysokość:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+        <cecha nazwa="Wypełnienie:">
+          <definicja><![CDATA[230 LITERS]]></definicja>
+        </cecha>
+        <cecha nazwa="Posiada atest:">
+          <definicja><![CDATA[PZH]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja wypełnienie:">
+          <definicja><![CDATA[6 miesięcy ]]></definicja>
+        </cecha>
+        <cecha nazwa="Gwarancja pokrowiec:">
+          <definicja><![CDATA[24 miesiące]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (przedpłata):">
+          <definicja><![CDATA[35.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Koszt wysyłki (płatność przy odbiorze):">
+          <definicja><![CDATA[40.0]]></definicja>
+        </cecha>
+        <cecha nazwa="Maksymalna ilość w przesyłce:">
+          <definicja><![CDATA[]]></definicja>
+        </cecha>
+      </cechy>
+      <dostepnosc>7</dostepnosc>
+<koszty_transportu><koszt wysylka="Kurier" platnosc="przelew" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="pobranie" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">40.0</koszt><koszt wysylka="Kurier" platnosc="e-platnosc" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt><koszt wysylka="Kurier" platnosc="raty" koszt-kolejna-sztuka="0" ilosc-w-paczce="1">35.0</koszt></koszty_transportu>
     </produkt>
     <produkt>
       <id>55932222046590</id>
